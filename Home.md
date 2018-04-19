@@ -1,1 +1,3 @@
-Welcome to the pdp10-its-disassembler wiki!
+Documentation.
+
+See the side bar to the right for information.
