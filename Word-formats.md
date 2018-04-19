@@ -18,4 +18,4 @@ One 36-bit word is stored as six frames.  Each frame holds six bits from the wor
 
 ### DECtape image
 
-36-bit words are stored as 18-bit half words, most significant first.  Each half word is stored as four octets in little endian order.
+36-bit words are stored as 18-bit half words, most significant first.  Each half word is stored as four octets in little endian order.  DECtape blocks are 256 18-bit words, stored contiguously with no padding or metadata.
