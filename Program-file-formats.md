@@ -6,7 +6,7 @@ Supported program formats:
 - STINK REL (in progress)
 - Raw
 
-Not suppored yet, pull requests are welcome:
+Not supported yet, pull requests are welcome:
 
 - DEC SAV
 - DEC EXE
