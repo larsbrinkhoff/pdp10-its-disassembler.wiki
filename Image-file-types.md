@@ -14,8 +14,17 @@ Executable or relocatable.
 
 ### Disk images
 
+- ITS file system
+  - RP02/03
+  - RP06
+
 ### Magnetic tapes
 
+- ITS DUMP
+- ITS MAGDMP
+
 ### DECtapes
+
+- ITS MACDMP
 
 ### Paper tapes
