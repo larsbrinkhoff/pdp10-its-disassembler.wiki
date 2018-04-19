@@ -10,7 +10,7 @@ Five characters from a 36-bit word are stored right-justified in five octets.  T
 
 ### ITS evacuate format
 
-This is a complex encoding that preserves readability of ASCII text and also converts line endings and some Lisp machine code.
+This is a complex encoding that preserves readability of ASCII text and also converts line endings and some Lisp machine characters.
 
 ### Paper tape image
 
