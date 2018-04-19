@@ -1,17 +1,13 @@
-TODO.
+Supported program formats:
 
-### ITS SBLK
+- ITS SBLK
+- ITS PDUMP
+- WAITS DMP
+- STINK REL (in progress)
+- Raw
 
-### ITS PDUMP
+Not suppored yet, pull requests are welcome:
 
-### STINK REL
-
-### DEC SAV
-
-### DEC EXE
-
-### DEC REL
-
-### WAITS DMP
-
-### Raw
+- DEC SAV
+- DEC EXE
+- DEC REL
