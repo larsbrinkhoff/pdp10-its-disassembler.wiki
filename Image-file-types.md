@@ -21,7 +21,7 @@ Executable or relocatable.
 ### Magnetic tapes
 
 - ITS DUMP
-- ITS MAGDMP
+- ITS MAGDMP/MAGFRM
 
 ### DECtapes
 
